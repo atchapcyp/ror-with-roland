@@ -1,8 +1,8 @@
 ---
 branch: 01-foundation
-student: ""
+student: "Sha"
 group: ""
-date: ""
+date: "2026-03-21"
 mode: ""
 ---
 
@@ -11,13 +11,13 @@ mode: ""
 ## Checkpoints
 
 ### 1. It Works
-- [ ] App runs at localhost:3000/posts
+- [x] App runs at localhost:3000/posts
 
 ### 2. Count Commands
-- [ ] Student can state the number of commands used
+- [x] Student can state the number of commands used
 
 ### 3. Scaffold Files
-- [ ] Student can describe what's in `config/routes.rb`
+- [x] Student can describe what's in `config/routes.rb`
 
 ---
 
@@ -25,16 +25,26 @@ mode: ""
 
 _(Record observations, questions, and interventions below)_
 
+- [session-start] question: นักเรียนถามว่าจะเรียน Ruby on Rails ยังไง — intro question
+- [session-start] type: how-to
+- [session-start] independence: asked-directly
+- [session-start] question: ถามถึง progress ของตัวเอง
+- [session-start] type: how-to
+- [session-start] independence: asked-directly
+- [session-start] question: มี experience จาก framework อื่น แต่ไม่ต้องการเปรียบเทียบ — เริ่ม rails new
+- [session-start] type: concept
+- [session-start] independence: tried-first
+
 ---
 
 ## Branch Summary
 
 ```yaml
-started: ""
-finished: ""
-completed:
-total_questions:
-independence_score:
-understanding_score:
-curiosity_score:
+started: "session-start"
+finished: "session-end"
+completed: true
+total_questions: 10
+independence_score: 4
+understanding_score: 5
+curiosity_score: 1
 ```
