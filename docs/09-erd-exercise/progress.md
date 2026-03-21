@@ -2,115 +2,118 @@
 step: 09-erd-exercise
 title: "ERD Exercise — Progress Tracker"
 day: 1
+student: "Sha"
+date: "2026-03-21"
 ---
 
 # Progress: ERD Exercise
 
-**Name:** ___________________________
-**Date:** ___________________________
-**Group:** ___________________________
+**Name:** Sha
+**Date:** 2026-03-21
+**Group:** Solo
 
 ---
 
 ## OddlyHonest ERD
 
-- [ ] Generated ERD with `bundle exec rails-erd`
-- [ ] Diagram matches the app I built (all models and associations visible)
+- [x] Generated ERD with `bundle exec rake erd` (needed graphviz + credentials fix)
+- [x] Diagram matches the app built (all models and associations visible)
 
 **Observations about the ERD:**
 
-> _Write anything surprising or interesting you noticed in the diagram._
+> Saw all relationships — Post, User, Comment, Tag, PostTag, Follow clearly visible
 
 ---
 
 ## Problem 1: Food Delivery
 
-- [ ] Attempted
-- [ ] Correct (all entities and relationships identified)
-- [ ] Needed help
+- [x] Attempted
+- [x] Correct (all entities and relationships identified)
+- [ ] Needed help (missed Restaurant initially, nudged)
 
 **Key insight I learned:**
 
-> ___________________________
+> OrderItem is a join table like PostTag — but carries quantity and price
 
 ---
 
 ## Problem 2: Hotel Booking
 
-- [ ] Attempted
-- [ ] Correct (all entities and relationships identified)
+- [x] Attempted
+- [x] Correct (all entities and relationships identified)
 - [ ] Needed help
 
 **Key insight I learned:**
 
-> ___________________________
+> Booking is a join table between Guest and Room with check_in/check_out as extra fields
 
 ---
 
 ## Problem 3: School System
 
-- [ ] Attempted
-- [ ] Correct (all entities and relationships identified)
+- [x] Attempted
+- [x] Correct (all entities and relationships identified)
 - [ ] Needed help
 
 **Key insight I learned:**
 
-> ___________________________
+> Enrollment = PostTag pattern — Student has_many :courses, through: :enrollments
 
 ---
 
 ## Problem 4: E-commerce
 
-- [ ] Attempted
-- [ ] Correct (all entities and relationships identified)
+- [x] Attempted
+- [x] Correct (all entities and relationships identified)
 - [ ] Needed help
 
 **Key insight I learned:**
 
-> ___________________________
+> CartItem is mutable (editable), OrderItem is immutable (historical record with frozen price)
 
 ---
 
 ## Problem 5: Social Media Follow System
 
-- [ ] Attempted
-- [ ] Correct (all entities and relationships identified)
-- [ ] Needed help
+- [x] Attempted
+- [x] Correct (all entities and relationships identified)
+- [ ] Needed help (initially said 1 FK, corrected to 2)
 
 **Key insight I learned:**
 
-> ___________________________
+> Self-referential association — Follow table has 2 FKs (follower_id, followed_id) both pointing to users table
 
 ---
 
 ## Model Generation
 
-**Which problem did you generate models for?** ___________________________
+**Which problem did you generate models for?** Social Media Follow System
 
-- [ ] Ran `rails g model` commands
-- [ ] Ran `rails db:migrate`
-- [ ] Generated ERD for the new models
-- [ ] ERD matches my paper drawing
+- [x] Ran `rails g model` commands
+- [x] Ran `rails db:migrate`
+- [x] Generated ERD for the new models
+- [x] ERD matches paper drawing
 
 ---
 
-## Day 1 Reflection
+## Interaction Log
 
-**What was the most important thing I learned today?**
+- [session] question: Food Delivery ERD — concept — tried-first (missed Restaurant)
+- [session] question: Hotel Booking ERD — concept — tried-first ✅
+- [session] question: School System ERD — concept — tried-first ✅
+- [session] question: E-commerce CartItem vs OrderItem — why — tried-first ✅ (curiosity)
+- [session] question: Follow System FK count — concept — tried-first (said 1, corrected to 2)
+- [session] question: seed users in console — how-to — asked-directly
 
-> ___________________________
+## Branch Summary
 
-**What concept am I most confident about?**
-
-> ___________________________
-
-**What concept do I want to revisit tomorrow?**
-
-> ___________________________
-
-**On a scale of 1-5, how confident am I that I can model a new business problem as an ERD?**
-
-> [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ]
+- started: session-start
+- finished: session-end
+- completed: ✅
+- total_questions: 6
+- independence_score: 83% (5 tried-first / 1 asked-directly)
+- understanding_score: 100% (all 5 problems solved)
+- curiosity_score: 1 (asked about CartItem vs OrderItem difference)
 
 ---
 
@@ -118,11 +121,10 @@ day: 1
 
 | Area | Status |
 |------|--------|
-| OddlyHonest ERD generated | |
-| Problem 1 — Food Delivery | |
-| Problem 2 — Hotel Booking | |
-| Problem 3 — School System | |
-| Problem 4 — E-commerce | |
-| Problem 5 — Follow System | |
-| Generated models for chosen problem | |
-| Day 1 reflection completed | |
+| OddlyHonest ERD generated | ✅ |
+| Problem 1 — Food Delivery | ✅ |
+| Problem 2 — Hotel Booking | ✅ |
+| Problem 3 — School System | ✅ |
+| Problem 4 — E-commerce | ✅ |
+| Problem 5 — Follow System | ✅ |
+| Generated models for chosen problem | ✅ (Social Media Follow) |
